@@ -7,3 +7,8 @@ en crear
 repositorio
 
 usando GIT
+
+por medio 
+
+de consola
+
